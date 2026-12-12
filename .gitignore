@@ -1,0 +1,20 @@
+# Personal career & configuration files
+cv.md
+profile.yml
+portals.yml
+.env
+.env.*
+
+# Personal job tracker spreadsheets & exports
+*.csv
+*.xlsx
+*.xls
+*.ods
+tracker.*
+
+# Dependencies
+node_modules/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
